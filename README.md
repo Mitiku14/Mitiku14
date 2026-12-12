@@ -2,32 +2,86 @@
 
 ### Software Engineering Student | Full-Stack Developer
 
-I'm a Software Engineering student passionate about building practical software solutions and solving real-world problems.
+I am a Software Engineering student at Addis Ababa Science and Technology University (AASTU), passionate about building practical software solutions and solving real-world problems.
 
-- 🎓 B.Sc. Software Engineering at AASTU (Expected 2027)
-- 💻 Interested in Backend Engineering and Full-Stack Development
-- 🚀 Building applications with Node.js, React, Next.js, and Python
+I enjoy working on backend systems, designing APIs, and developing scalable web applications. I'm continuously learning, improving my engineering skills, and exploring new technologies.
+
+- 🎓 B.Sc. Software Engineering at AASTU — Expected 2027
+- 💻 Focused on Backend and Full-Stack Development
+- 🚀 Experienced with Node.js, Express.js, React, and Next.js
 - 🧠 Solved 700+ algorithmic problems
-- 🌱 Always learning and improving my engineering skills
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌱 Always learning and open to new challenges
 
-### 🛠️ Technical Skills
+---
 
-**Languages:** JavaScript, TypeScript, Python, Java
+### Technical Skills
 
-**Frontend:** React, Next.js, Tailwind CSS
+**Programming Languages**
 
-**Backend:** Node.js, Express.js, Django, FastAPI
+JavaScript · TypeScript · Python · Java
 
-**Databases:** PostgreSQL, MySQL, MongoDB
+**Frontend Development**
 
-**Tools:** Git, GitHub, Postman
+React · Next.js · HTML · CSS · Tailwind CSS
 
-### 🚀 Featured Projects
+**Backend Development**
 
-Coming soon
+Node.js · Express.js · Django · FastAPI · REST APIs
 
-### 📫 Connect With Me
+**Databases**
 
+PostgreSQL · MySQL · MongoDB
+
+**Tools & Technologies**
+
+Git · GitHub · Postman 
+
+---
+
+### Featured Projects
+
+**AfriSTEAM Innovation Hub**
+
+A platform supporting STEAM education through courses, competitions, enrollment, and student management.
+
+- Backend development and REST API implementation.
+- Authentication and authorization.
+- Course, enrollment, and competition management.
+
+**Like Lottery**
+
+A mobile and web application connecting buyers and sellers.
+
+- Flutter and Dart mobile application.
+- Next.js web application.
+- REST API integration and multilingual support.
+
+---
+
+### Problem Solving
+
+- 700+ algorithmic problems solved.
+- Interested in Data Structures and Algorithms.
+- Continuously improving problem-solving and programming skills.
+
+---
+
+### Currently Learning
+
+- Advanced Backend Development
+- Distributed Systems
+- System Design
+- Agentic AI and Retrieval-Augmented Generation
+
+---
+
+### Let's Connect
+
+- GitHub: https://github.com/Mitiku14/
 - LinkedIn: https://www.linkedin.com/in/mitiku-tadesse-707234301/
-- Email: mitiktadesse1212@gmail.com
-- Portfolio: 
+- Email: mitikutadesse1212@gmail.com
+
+---
+
+*Building, learning, and improving one project at a time.*
