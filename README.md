@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mitiku Tadesse 👋
 
-<!--
-**Mitiku14/Mitiku14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student passionate about building practical software solutions and solving real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Sc. Software Engineering at AASTU (Expected 2027)
+- 💻 Interested in Backend Engineering and Full-Stack Development
+- 🚀 Building applications with Node.js, React, Next.js, and Python
+- 🧠 Solved 700+ algorithmic problems
+- 🌱 Always learning and improving my engineering skills
+
+### 🛠️ Technical Skills
+
+**Languages:** JavaScript, TypeScript, Python, Java
+
+**Frontend:** React, Next.js, Tailwind CSS
+
+**Backend:** Node.js, Express.js, Django, FastAPI
+
+**Databases:** PostgreSQL, MySQL, MongoDB
+
+**Tools:** Git, GitHub, Postman
+
+### 🚀 Featured Projects
+
+Coming soon
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/mitiku-tadesse-707234301/
+- Email: mitiktadesse1212@gmail.com
+- Portfolio: 
